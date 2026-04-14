@@ -1,0 +1,460 @@
+
+
+
+@media all and (max-width: 600px) and (min-width: 320px) {
+    /*Header*/
+.main_nav {
+    display: flex !important;
+    margin: 0 !important;
+}
+ /*Header*/
+/*Create Logos*/
+.logo_list {
+    display: block;
+    width: 100%;
+}
+.immac_design {
+    margin-bottom: 15px;
+}
+.immac_design h4 {
+    padding: 0 72px;
+}
+.our_feature_client {
+       width: 100% !important;
+}
+#get_your_custom:before {
+    width: 100% !important;
+}
+.sucess_brands {
+    width: 100%;
+}
+.form_area h2 {
+    font-size: 22px;
+    color: #fff;
+}
+.get_content h2:before {
+    left: 46%;
+}
+.get_content h1 {
+    margin-top: 24px;
+}
+.get_btn_set a {
+    display: flex !important;
+    align-items: center;
+}
+.get_btn_set {
+    margin-bottom: 0;
+}
+.get_cus_list {
+    margin: 17px 0;
+}
+.form_main_area {
+    padding: 0 7%;
+}
+/*Create Logos*/
+
+/*Get your Custom*/
+.form_area p{
+    color: #fff;
+}
+.get_content h1 {
+    font-size: 32px;
+    text-align: center;
+}
+.get_content h2 {
+    font-size: 28px;
+    text-align: center;
+    padding: 10px 0;
+}
+.get_border {
+    margin: 0 auto;
+}
+.get_content p {
+    font-size: 14px;
+    text-align: center;
+    padding: 20px 0;
+}
+.get_cus_list ul {
+    margin: 0;
+    padding: 0 20px 0 0;
+}
+.get_cus_list ul li {
+    font-size: 12px;
+}
+.get_btn_set a {
+    margin-bottom: -3px;
+    display: table;
+}
+.feat_head {
+    padding-top: 34px;
+    text-align: center;
+    font-size: 18px;
+}
+.our_feature_client.d-flex {
+    flex-wrap: wrap;
+}
+.our_feature_client a {
+    margin: 6px !important;
+}
+#custom_logos h2 {
+    padding-top: 80px;
+}
+#custom_logos p {
+    font-size: 15px;
+}
+/*Get your Custom*/
+
+/*Best Seller*/
+.cer_heading {
+    font-size: 22px;
+    padding-top: 40px;
+}
+.cer_para {
+    font-size: 15px;
+    padding: 0 30px;
+}
+
+
+/*Best Seller*/
+
+/*Process*/
+.single-process {
+    width: 100%;
+}
+/*Process*/
+}
+@media screen and (max-width: 768px) {
+    .get_content h1 {
+        margin-top: 27px;
+    }
+    .get_btn_set {
+        margin-bottom: 0;
+    }
+    .form_main_area {
+        padding: 0 10%;
+    }   
+    /*Process*/
+    
+.single-process {
+    width: 100%;
+}
+/*Process*/
+/*Get your Custom*/
+.get_content h2:before {
+    left: 46%;
+}
+
+.get_cus_list ul li {
+    font-size: 12px;
+}
+.get_cus_list ul {
+    margin: 0;
+    padding: 0 20px 0 0;
+}
+
+.get_content p {
+    font-size: 14px;
+    text-align: center;
+    padding: 20px 0;
+}
+.form_area p{
+    color: #fff;
+}
+.get_content h1 {
+    font-size: 32px;
+    text-align: center;
+}
+.get_content h2 {
+    font-size: 28px;
+    text-align: center;
+    padding: 10px 0;
+}
+.get_border {
+    margin: 0 auto;
+}
+.feat_head {
+    padding-top: 34px;
+}
+.sign_up_form input {
+    padding: 23px 14px;
+}
+#get_your_custom:after {
+    background: none;
+}
+#get_your_custom {
+    min-height: 100vh;
+    height: auto;
+    padding-top: 110px;
+}
+.get_btn_set a {
+    padding: 13px 22px;
+    font-size: 12px;
+}
+.our_feature_client.d-flex {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+.header_detail {
+    display: none;
+}
+/*Get your Custom*/
+    /*Most innovative*/
+.innovative_content h3 {
+       color: #151b27;
+    font-size: 18px;
+    text-align: center;
+    padding-top: 32px;
+}
+.innovative_content p {
+    font-size: 15px;
+    text-align: center;
+}
+.innovative_order {
+    width: 43%;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 14px;
+}
+.custom_img_area {
+    justify-content: center;
+    display: flex;
+}
+/*Most innovative*/
+/*Create Logos*/
+.creates_champion {
+    display: none;
+}
+.sucess_brands h2 {
+    font-size: 26px;
+    text-align: center;
+    padding: 60px 0 0 0;
+}
+.sucess_brands p {
+    font-size: 14px;
+    text-align: center;
+    padding: 10px 0;
+}
+/*Best Seller*/
+.cer_heading {
+    font-size: 22px;
+    padding-top: 40px;
+}
+.cer_para {
+    font-size: 15px;
+    padding: 0 30px;
+}
+
+
+/*Create Logos*/
+ 
+}
+@media screen and (max-width: 992px) {
+    .form_main_area {
+        padding-right: 30%;
+        padding-left: 0;
+    }
+    
+    .get_content h1 {
+        margin-top: 17px;
+    }
+    .innovative_content h3 {
+        padding-top: 37px;
+    }
+    .get_btn_set {
+        margin-bottom: 0;
+    }
+        /*Process*/
+.connect0{
+    display: none;
+}
+.connect1{
+    display: none;
+}
+.connect2{
+    display: none;
+}
+.connect3{
+    display: none;
+}
+.single-process {
+    width: 50%;
+}
+/*Process*/
+   /*Most innovative*/ 
+.custom_img_area {
+    justify-content: center;
+    display: flex;
+}
+/*Most innovative*/
+/*Create Logos*/
+.creates_champion {
+    display: none;
+}
+.sucess_brands h2 {
+    font-size: 26px;
+    text-align: center;
+}
+.sucess_brands p {
+    font-size: 14px;
+    text-align: center;
+    padding: 10px 0;
+}
+.custom_img_area {
+    justify-content: center;
+    display: flex;
+}
+/*Create Logos*/
+
+/*Get your Custom*/
+
+.get_cus_list {
+    display: flex;
+    margin-top: 0;
+}
+
+.get_cus_list ul li {
+    font-size: 12px;
+}
+.get_cus_list ul {
+    margin: 0;
+    padding: 0 20px 0 0;
+}
+
+.get_content p {
+    font-size: 14px;
+    text-align: center;
+    padding: 20px 0;
+}
+.form_area p{
+    color: #fff;
+}
+.get_content h1 {
+    font-size: 32px;
+}
+.get_content h2 {
+    font-size: 28px;
+    padding: 10px 0;
+}
+.feat_head {
+    padding-top: 34px;
+}
+.sign_up_form input {
+    padding: 23px 14px;
+}
+#get_your_custom:after {
+    background: none;
+}
+#get_your_custom {
+    min-height: 100vh;
+    height: auto;
+    padding-top: 110px;
+}
+.get_btn_set a {
+    padding: 13px 22px;
+    font-size: 12px;
+}
+.our_feature_client.d-flex {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+.header_detail {
+    display: none;
+}
+.form_area h2 {
+    color: #fff;
+}
+.sucess_brands {
+    width: 100%;
+    padding: 30px 0;
+}
+#get_your_custom:before {
+    width: calc(100% + 5px);
+}
+.get_content h1 {
+    font-size: 39px;
+}
+.get_btn_set a:last-child {
+    margin-top: 10px;
+    display: table;
+}
+/*Get your Custom*/
+}
+@media only screen and (max-width: 1200px) and (min-width: 992px)  {
+/*Create Logos*/
+#create_logos {
+    padding-top: 41px;
+}
+/*Create Logos*/
+
+/*Get your Custom*/
+.get_btn_set a {
+    padding: 13px 36px;
+    font-size: 12px;
+}
+.get_cus_list ul {
+    margin: 0;
+    padding: 0 11px 0 0;
+}
+.get_cus_list {
+    display: flex;
+}
+.get_btn_set {
+    display: flex;
+    align-items: center;
+}
+#get_your_custom:after {
+    width: calc(51% - 13px);
+}
+.get_content h1 {
+    font-size: 39px;
+}
+.get_btn_set a:last-child {
+    margin-top: 10px;
+    display: table;
+}
+#get_your_custom {
+    height: 719px;
+}
+
+/*Get your Custom*/
+
+
+/*Best Seller*/
+.cer_para {
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+    font-family: var(--fam-ubunturegular);
+    padding: 0 110px;
+}
+/*Best Seller*/
+}
+
+
+
+
+@media screen and (max-width: 1450px) {
+/*Get your Custom*/
+.get_content p {
+    font-size: 16px;
+}
+.our_feature_client {
+    margin-bottom: 0;
+    width: 90%;
+}
+/*Get your Custom*/
+/*Best Seller*/
+.cer_para {
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+    font-family: var(--fam-ubunturegular);
+    padding: 0 110px;
+}
+/*Best Seller*/
+
+}
+
+

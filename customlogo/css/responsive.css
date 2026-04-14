@@ -1,0 +1,1320 @@
+@media (max-width: 1680px) {
+
+    .banner-logo-wrap {
+        right: 122px;
+        top: 185px;
+        width: 663px;
+    }
+
+    .banner-loog-img {
+        width: 200px !important;
+        height: 200px;  
+    }
+
+    .banner-images-wrapper-1 {
+        width: 200px;
+        top: 457px;
+        left: 84px;
+    }
+
+    .logo-img-2 {
+        top: 170px;
+    }
+
+    .banner-images-wrapper-2 {
+        width: 200px;
+        top: -250px;
+    }
+
+    .logo-img-4 {
+        top: 170px;
+    }
+
+    .banner-images-wrapper-3 {
+        width: 200px;
+        top: 338px;
+        right: 36px;
+    }
+
+    .logo-img-6 {
+        top: 295px;
+    }
+
+
+}
+
+
+
+
+@media (max-width: 1439px) {
+    .main-package {
+        padding: 50px 0px;
+    }
+
+    .footer-top {
+        padding: 50px 0 90px;
+    }
+
+    .banner-images-wrapper-2 {
+        top: -254px;
+    }
+
+    
+
+    
+}
+
+
+@media (max-width: 1365px) {
+    .banner-logo-wrap {
+        right: 100px;
+    }
+}
+
+
+@media (max-width: 1199px) {
+    .logo a img {
+        width: 80%;
+        margin-top: 10px;
+    }
+    .packages-info a.order {
+        padding: 7px 10px;
+    }
+    .main-banner .offset-md-1 {
+        margin-left: 0;
+    }
+    .clin_img img {
+        margin: -73px auto 0;
+        width: 50% !important;
+    }
+    .term-text ul li a {
+        padding-right: 6px;
+        padding-left: 6px;
+        font-size: 12px;
+    }
+    .testimonial .heading h2 {
+        font-size: 24px;
+    }
+    .supreme-sec .heading h3 {
+        font-size: 20px;
+    }
+    .supreme-sec .heading h2 span {
+        font-size: 30px;
+    }
+    .packages-info h2 {
+        font-size: 23px;
+    }
+    .icon-wrapper img {
+        width: 75% !important;
+    }
+    .header-sec ul.list-inline {
+        float: none;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .main-banner {
+        text-align: center;
+        height: auto;
+        padding: 50px 0;
+    }
+
+
+    .header-sec ul.list-inline li {
+        padding: 0 10px;
+        display: inline-block;
+        padding-bottom: 17px;
+        border: none;
+    }
+    .header-sec ul.list-inline li a.get-btn {
+        margin-top: 5px;
+        padding: 10px 20px;
+        display: inline-block;
+    }
+    .main-banner article a {
+        margin-bottom: 40px;
+        font-size: 7px;
+    }
+    .chat-sec h2 strong {
+        font-size: 19px;
+        background-color: #ff4328;
+        color: #fff;
+        padding: 5px 20px;
+        display: inline-block;
+        margin-top: 20px;
+    }
+    .chat-sec a.lets {
+        float: inherit;
+        margin-top: 15px;
+    }
+    .chat-sec {
+        padding: 7% 0;
+        background-position: inherit;
+        background-size: inherit;
+    }
+    .packages-sec:before {
+        display: none;
+    }
+    .packages-sec:after {
+        display: none;
+    }
+    .packages-info {
+        margin-top: 30%;
+        height: 500px;
+        background-color: #ffff;
+    }
+    .supreme-sec ul li {
+        border-right: none;
+        padding: 15px 30px;
+    }
+    .footer-bg {
+        text-align: center;
+    }
+    .copy-para p {
+        padding-bottom: 15px;
+    }
+    .clin_img .slick-slide img {
+        display: block;
+        margin: -40px auto 0;
+        width: 50%;
+    }
+    .client-sec p {
+        font-weight: 600;
+        text-align: center;
+        font-size: 10px;
+    }
+    .main-banner article h2 {
+        font-size: 19px;
+    }
+    .packages-sec .heading h2 {
+        font-size: 28px;
+    }
+
+    .banner-text-wrap h3 {
+        font-size: 35px;
+        line-height: normal;
+    }
+
+    .main-portfolio {
+        padding: 50px 0;
+    }
+
+    .footer-phone a.footer-btn {
+        font-size: 23px;
+    }
+
+    .logo-img-6 {
+        right: 40px;
+        top: 267px;
+    }
+
+    .logo-img-3 {
+        left: 350px;
+        top: 101px;
+    }
+    .logo-img-4 {
+        left: 306px;
+        top: 177px;
+    }
+
+    .logo-img-1 {
+        left: 288px; 
+    }
+
+    .logo-img-2 {
+        left: 246px;
+        top: 106px;
+    }
+
+    .banner-logo-wrap {
+        top: 0;
+        width: 500px;
+        height: 387px;
+    }
+
+    .banner-loog-img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .banner-logo-wrap {
+        display: none;
+    }
+
+
+}
+
+
+
+@media (max-width: 991px) {
+    .logo a img {
+        width: 50%;
+        margin-top: 10px;
+    }
+    .card-icon {
+    margin-top: 15px;
+}
+
+.packages-sec {
+    padding: 6% 0 10%;
+    }
+    .testimonial {
+    padding: 6% 0 10%;
+    }
+
+    .header-sec ul.list-inline li a p {
+        display: none;
+    }
+    .header-sec ul.list-inline li a i {
+        padding-right: 0;
+        font-size: 19px;
+    }
+    .main-banner .offset-md-1 {
+        margin-left: 0;
+    }
+    .clin_img img {
+        margin: -73px auto 0;
+        width: 50% !important;
+    }
+    .term-text ul li a {
+        padding-right: 6px;
+        padding-left: 6px;
+        font-size: 12px;
+    }
+    .testimonial .heading h2 {
+        font-size: 24px;
+    }
+    .supreme-sec .heading h3 {
+        font-size: 20px;
+    }
+    .supreme-sec .heading h2 span {
+        font-size: 30px;
+    }
+    .packages-info h2 {
+        font-size: 23px;
+    }
+    .icon-wrapper img {
+        width: 75% !important;
+    }
+    .header-sec ul.list-inline {
+        float: none;
+        margin-top: 20px;
+        text-align: left;
+    }
+
+    .logo {
+        text-align: center;
+    }
+    .main-banner {
+    text-align: left;
+}
+    .header-sec ul.list-inline li {
+        padding: 0 10px;
+        display: inline-block;
+        padding-bottom: 17px;
+        border: none;
+    }
+    .header-sec ul.list-inline li a.get-btn {
+        margin-top: 5px;
+        padding: 10px 20px;
+        display: inline-block;
+    }
+    .main-banner article a {
+        margin-bottom: 40px;
+        font-size: 7px;
+    }
+    .chat-sec h2 strong {
+        font-size: 19px;
+        background-color: #ff4328;
+        color: #fff;
+        padding: 5px 20px;
+        display: inline-block;
+        margin-top: 20px;
+    }
+    .chat-sec a.lets {
+        float: inherit;
+        margin-top: 15px;
+    }
+    .chat-sec {
+        padding: 7% 0;
+        background-position: center;
+        background-size: cover;
+    }
+    .packages-sec:before {
+        display: none;
+    }
+    .packages-sec:after {
+        display: none;
+    }
+    .packages-info {
+        margin-top: 30%;
+        height: 500px;
+        background-color: #ffff;
+    }
+    .supreme-sec ul li {
+        border-right: none;
+        padding: 15px 30px;
+    }
+    .footer-bg {
+        text-align: center;
+    }
+    .copy-para p {
+        padding-bottom: 15px;
+    }
+    .clin_img .slick-slide img {
+        display: block;
+        margin: -40px auto 0;
+        width: 50%;
+    }
+   .client-sec p {
+    font-weight: 600;
+    text-align: left;
+    font-size: 9px;
+    padding-top: 0;
+}
+    .main-banner article h2 {
+        font-size: 19px;
+    }
+    .packages-sec .heading h2 {
+        font-size: 28px;
+    }
+
+    .main-banner article a i {
+        margin-left: 5px;
+    }
+
+    .main-award {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .award-text-wrap h3 {
+        font-size: 36px;
+    }
+
+    .footer-phone a.footer-btn {
+        font-size: 17px;
+    }
+
+    .footer-phone h4, .payment h4 {
+        font-size: 16px;
+    }
+
+    .banner-logo-wrap {
+        display: none;
+    } 
+
+    .entry-box {
+        width: 70%;
+    }
+
+.responsive-slider-1 {
+    margin: 0;
+}
+.client-sec h3 {
+    font-size: 16px;
+    line-height: 28px;
+}
+.heading h2 {
+    font-size: 30px;
+}
+.heading h3 {
+    font-size: 31px;
+}
+.heading p {
+    font-size: 15px;
+}
+.portfolio-wrap .btn {
+    margin-top: 25px;
+}
+.heading p br{
+    display: none;
+}
+.client_content p {
+    font-size: 13px;
+}
+.footer-top h3 {
+    font-size: 35px;
+}
+.footer-top h2 {
+    font-size: 34px;
+}
+.discount-img {
+    top: 6%;
+    right: 23%;
+}
+}
+
+
+
+@media (max-width: 767px) {
+    ul.list-inline {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .testimonial {
+    padding: 6% 0 10%;
+    }
+
+     .packages-sec {
+    padding: 6% 0 10%;
+     }
+
+    .header-sec ul.list-inline li a p {
+        display: none;
+    }
+    .header-sec ul.list-inline li a i {
+        padding-right: 5px;
+        font-size: 19px;
+    }
+    .main-banner .offset-md-1 {
+        margin-left: 0;
+    }
+    .clin_img img {
+        margin: -73px auto 0;
+        width: 50% !important;
+    }
+    .term-text ul li a {
+        padding-right: 6px;
+        padding-left: 6px;
+        font-size: 12px;
+    }
+    .testimonial .heading h2 {
+        font-size: 24px;
+    }
+    .supreme-sec .heading h3 {
+        font-size: 20px;
+    }
+    .supreme-sec .heading h2 span {
+        font-size: 30px;
+    }
+    .packages-info h2 {
+        font-size: 23px;
+    }
+    .icon-wrapper img {
+        width: 75% !important;
+    }
+    .header-sec ul.list-inline {
+        float: none;
+        margin-top: 20px;
+        text-align: center;
+    }
+    .logo {
+        text-align: left;
+    }
+    .main-banner {
+        text-align: left;
+    }
+    .header-sec ul.list-inline li {
+        padding: 0 10px;
+        display: block;
+        padding-bottom: 17px;
+        border: none;
+    }
+    .header-sec ul.list-inline li a.get-btn {
+        margin-top: 5px;
+        padding: 10px 20px;
+        display: inline-block;
+        font-size: 11px;
+    }
+    .main-banner article a {
+        margin-bottom: 40px;
+        font-size: 7px;
+    }
+    .chat-sec h2 strong {
+        font-size: 19px;
+        background-color: #ff4328;
+        color: #fff;
+        padding: 5px 20px;
+        display: inline-block;
+        margin-top: 20px;
+    }
+    .chat-sec a.lets {
+        float: inherit;
+        margin-top: 15px;
+    }
+    .chat-sec {
+        padding: 7% 0;
+        background-position: center;
+        background-size: cover;
+    
+    }
+    .packages-sec:before {
+        display: none;
+    }
+    .packages-sec:after {
+        display: none;
+    }
+    .packages-info {
+        margin-top: 30%;
+        height: 500px;
+        background-color: #ffff;
+    }
+    .supreme-sec ul li {
+        border-right: none;
+        padding: 15px 30px;
+    }
+    .footer-bg {
+        text-align: center;
+    }
+    .copy-para p {
+        padding-bottom: 15px;
+    }
+    .clin_img .slick-slide img {
+        display: block;
+        margin: -40px auto 0;
+        width: 50%;
+    }
+    .client-sec p {
+        font-weight: 600;
+        text-align: center;
+        font-size: 10px;
+    }
+    .main-banner article h2 {
+        font-size: 19px;
+        text-align: left;
+    }
+    .packages-sec .heading h2 {
+        font-size: 28px;
+    }
+
+    .client_content {
+        height: 305px;
+    }
+
+    .banner_form_btn {
+    justify-content: left;
+    margin-left: 0;
+}
+    .sbt_set {
+        margin: 20px 10px;
+    }
+
+    .client-sec h3 {
+        text-align: center;
+    }
+
+    .heading h3 {
+        font-size: 30px;
+    }
+
+    .heading h2 {
+        font-size: 25px;
+    }
+
+    .award-text-wrap h2 {
+        font-size: 30px;
+    }
+
+    .award-text-wrap h3 {
+        font-size: 27px;
+    }
+
+    .cta-btn {
+        margin-bottom: 20px;
+    }
+
+    .award-text-wrap {
+        text-align: center;
+    }
+
+    .footer-phone a.footer-btn {
+        font-size: 12px;
+    }
+
+    .footer-phone h4, .payment h4 {
+        font-size: 12px;
+    }
+
+    .footer-top h3 {
+        font-size: 30px;
+    }
+.discount-img {
+    right: 6%;
+}
+}
+
+
+
+
+@media (max-width: 576px) {
+    .header-sec ul.list-inline {
+        float: none;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .packages-slider .slick-dots {
+        bottom: -47px;
+    }
+
+    .chat-sec ul li span {
+        display: none;
+    }
+
+    .creativity-slider .slick-prev {
+        left: -12px;
+    }
+
+    .creativity-slider .slick-next {
+        right: -20px;
+    }
+
+    .supreme-info{
+        border-right: none;
+    }
+
+      .header-sec ul.list-inline {
+        float: none;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .chat-sec ul li strong {
+        display: none;
+    }
+
+    .logo {
+        text-align: center;
+    }
+    .main-banner {
+    text-align: left;
+}
+    .header-sec ul.list-inline li {
+        padding: 0 10px;
+        display: block;
+        padding-bottom: 17px;
+        border: none;
+    }
+    .header-sec ul.list-inline li a.get-btn {
+        margin-top: 5px;
+        padding: 10px 20px;
+        display: inline-block;
+        font-size: 11px;
+    }
+    .main-banner article a {
+        margin-bottom: 40px;
+        font-size: 8px;
+    }
+    .chat-sec h2 strong {
+        font-size: 19px;
+        background-color: #ff4328;
+        color: #fff;
+        padding: 5px 20px;
+        display: inline-block;
+        margin-top: 20px;
+    }
+    .chat-sec a.lets {
+        float: inherit;
+        margin-top: 15px;
+    }
+    .chat-sec {
+        padding: 7% 0;
+        background-position: center;
+        background-size: cover;
+    }
+    .packages-sec:before {
+        display: none;
+    }
+    .packages-sec:after {
+        display: none;
+    }
+    .packages-info {
+        margin-top: 30%;
+        height: 500px;
+        background-color: #ffff;
+    }
+    .supreme-sec ul li {
+        border-right: none;
+        padding: 15px 30px;
+    }
+    .footer-bg {
+        text-align: center;
+    }
+    .copy-para p {
+        padding-bottom: 15px;
+    }
+    .testi-slider .slick-slide img {
+        display: block;
+        margin: -45px auto 0;
+    }
+    .client-sec p {
+        font-weight: 600;
+        text-align: center;
+    }
+    .main-banner article h2 {
+        font-size: 22px;
+        text-align: left;
+    }
+    .testi-slider .slick-prev::before {
+        display: none;
+    }
+    .testi-slider .slick-prev::after {
+        display: none;
+    }
+    .packages-sec .heading h2 {
+        font-size: 28px;
+    }
+
+     .testimonial {
+    padding: 6% 0 20%;
+    }
+    .discount-img {
+    right: 9%;
+}
+.discount-img img {
+    width: 150px;
+}
+}
+
+
+@media (max-width: 575px) {
+    .banner-text-wrap h3 {
+        font-size: 20px;
+        line-height: normal;
+    }
+
+    .main-banner {
+        padding: 40px 0 30px;
+    }
+
+    .client-sec h3 {
+        font-size: 27px; 
+    }
+
+    .portfolio-box {
+        margin: 10px 20px;
+    }
+
+    .award-text-wrap h2 {
+        font-size: 21px;
+    }
+
+    .heading h3 {
+        margin-bottom: 10px;
+    }
+
+    .footer-top h3 {
+        font-size: 20px;
+        line-height: normal;
+    }
+
+    .footer-top h2 {
+        font-size: 24px;
+        margin: 0 0 20px;
+    }
+
+    .footer-top {
+        padding: 50px 0;
+    }
+
+    .footer-bottom {
+        background: #000;
+        padding: 20px 10px 16px;
+    }
+
+    .entry-box {
+        width: 90%;
+    }
+    .portfolio-wrap {
+    padding-top: 15px;
+}
+}
+
+
+@media (max-width: 480px) {
+    .header-sec ul.list-inline {
+        float: none;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .client_content {
+        height: 350px;
+    }
+
+    .header-sec .col-12 {
+        -ms-flex: 0 0 50%;
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .creativity-slider .slick-next {
+        right: -10px;
+    }
+
+    .logo a img {
+        width: 80%;
+    margin-top: 10px;
+    }
+
+    .chat-sec ul li strong {
+        display: none;
+    }
+
+    .chat-sec ul li span {
+        display: none;
+    }
+    
+
+    .logo {
+        text-align: center;
+    }
+    .main-banner {
+    text-align: left;
+}
+    .header-sec ul.list-inline li {
+        padding: 0 3px;
+        display: block;
+        padding-bottom: 17px;
+        border: none;
+    }
+    .header-sec ul.list-inline li a.get-btn {
+    margin-top: 5px;
+    padding: 10px 12px;
+    display: inline-block;
+}
+    .main-banner article a {
+        margin-bottom: 40px;
+        font-size: 11px;
+    }
+    .chat-sec h2 strong {
+        font-size: 19px;
+        background-color: #ff4328;
+        color: #fff;
+        padding: 5px 20px;
+        display: inline-block;
+        margin-top: 20px;
+    }
+    .chat-sec a.lets {
+        float: inherit;
+        margin-top: 15px;
+    }
+    .chat-sec {
+        padding: 7% 0;
+        background-position: center;
+        background-size: cover;
+    }
+    .packages-sec:before {
+        display: none;
+    }
+    .packages-sec:after {
+        display: none;
+    }
+    .packages-info {
+        margin-top: 30%;
+        height: 500px;
+        background-color: #ffff;
+    }
+    .supreme-sec ul li {
+        border-right: none;
+        padding: 15px 30px;
+    }
+    .footer-bg {
+        text-align: center;
+    }
+    .copy-para p {
+        padding-bottom: 15px;
+    }
+    .testi-slider .slick-slide img {
+        display: block;
+        margin: -40px auto .0;
+    }
+    .client-sec p {
+        font-weight: 600;
+        text-align: center;
+    }
+    .main-banner article h2 {
+        font-size: 22px;
+        text-align: center;
+
+    }
+    .testi-slider .slick-prev::before {
+        display: none;
+    }
+    .testi-slider .slick-prev::after {
+        display: none;
+    }
+    .packages-sec .heading h2 {
+        font-size: 28px;
+    }
+
+    .testimonial {
+    padding: 6% 0 20%;
+    }
+
+.client-sec h3 {
+    font-size: 20px;
+    padding-bottom: 6px;
+}
+.heading h3 {
+    margin-bottom: 3px;
+    font-size: 20px;
+}
+.award-text-wrap h3 {
+    font-size: 24px;
+}
+.award-text-wrap p {
+    font-size: 13px;
+    padding: 8px 0px 17px;
+}
+.cta-btn {
+    font-size: 13px;
+    padding: 8px 13px;
+    margin-right: 4px;
+}
+.main-award {
+    padding: 30px 0;
+}
+.banner-text-wrap h3 {
+    font-size: 28px;
+}
+.banner-text-wrap p {
+    font-size: 17px;
+    padding: 6px 0px 15px;
+    line-height: 27px;
+}
+.discount-img img {
+    width: 140px;
+}
+}
+@media (max-width: 414px) {
+.discount-img {
+    right: 1%;
+    top: 10%;
+}
+.discount-img img {
+    width: 105px;
+}
+.header-sec ul.list-inline li a.get-btn {
+    padding: 9px 10px;
+    font-size: 9px;
+}
+}
+@media (max-width: 360px) {
+    .entry-box h1 {
+        font-size: 17px;
+    }
+    
+    .entry-right .text h2 {
+        font-size: 20px;
+    }
+    
+    .entry-right p {
+        font-size: 11px;
+        margin: 0;
+    }
+    
+    .entry-right input {
+        height: 40px;
+        padding-left: 10px;
+        font-size: 13px;
+    }
+    
+    .entery-submit {
+        font-size: 12px;
+    }
+    .header-sec ul.list-inline {
+        float: none;
+        margin-top: 20px;
+        text-align: center;
+    }
+    .creativity-slider .slick-prev {
+        left: 0;
+    }
+
+    .creativity-slider .slick-next {
+        right: 0;
+    }
+    .logo {
+        text-align: center;
+    }
+    .main-banner {
+    text-align: left;
+}
+.banner-text-wrap h3 {
+    font-size: 22px;
+}
+.banner-text-wrap p {
+    font-size: 14px;
+}
+    .header-sec ul.list-inline li {
+        padding: 0 10px;
+        display: block;
+        padding-bottom: 17px;
+        border: none;
+    }
+    .header-sec ul.list-inline li a.get-btn {
+        margin-top: 5px;
+        padding: 10px 20px;
+        display: inline-block;
+    }
+    .main-banner article a {
+        margin-bottom: 40px;
+        font-size: 11px;
+    }
+    .chat-sec h2 strong {
+        font-size: 19px;
+        background-color: #ff4328;
+        color: #fff;
+        padding: 5px 20px;
+        display: inline-block;
+        margin-top: 20px;
+    }
+    .chat-sec a.lets {
+        float: inherit;
+        margin-top: 15px;
+    }
+    .chat-sec {
+        padding: 7% 0;
+        background-position: center;
+        background-size: cover;
+    }
+    .packages-sec:before {
+        display: none;
+    }
+    .packages-sec:after {
+        display: none;
+    }
+    .packages-info {
+        margin-top: 20%;
+        height: 500px;
+        background-color: #ffff;
+    }
+    .supreme-sec ul li {
+        border-right: none;
+        padding: 15px 30px;
+    }
+    .footer-bg {
+        text-align: center;
+    }
+    .copy-para p {
+        padding-bottom: 15px;
+    }
+    .slick-slide img {
+        display: block;
+        margin: 0 auto;
+    }
+    .client-sec p {
+        font-weight: 600;
+        text-align: center;
+    }
+    .main-banner article h2 {
+        font-size: 22px;
+        text-align: center;
+
+    }
+    .testi-slider .slick-prev::before {
+        display: none;
+    }
+    .testi-slider .slick-prev::after {
+        display: none;
+    }
+    .packages-sec .heading h2 {
+        font-size: 28px;
+    }
+    .term-text ul li {
+        border-right: none;
+    }
+    .heading h2 {
+        font-size: 23px;
+    }
+
+    .client_area {
+    margin: 50px 10px 0;
+    }
+
+    .logo a img {
+        width: 60%;
+    margin-top: 10px;
+    }
+
+    .chat-sec ul li a span{
+        display: none;
+    }
+
+    .testimonial {
+    padding: 6% 0 25%;
+    position: relative;
+}
+
+.packages-sec {
+    padding: 6% 0 25%;
+}
+
+.chat-sec ul li a strong {
+    display: none;
+}
+
+.header-sec .col-12 {
+    -ms-flex: 0 0 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+}
+@media (max-width: 320px) {
+    .heading h2 {
+        font-size: 23px;
+    }
+
+    .creativity-slider .slick-next {
+        right: -5px;
+    }
+    .header-sec ul.list-inline {
+        float: none;
+        margin-top: 20px;
+        text-align: center;
+    }
+    .main-banner article h2 {
+        font-size: 30px;
+    }
+    .logo {
+        text-align: center;
+    }
+    .main-banner {
+        text-align: center;
+    }
+    .header-sec ul.list-inline li {
+        padding: 0 10px;
+        display: block;
+        padding-bottom: 17px;
+        border: none;
+    }
+    .header-sec ul.list-inline li a.get-btn {
+        margin-top: 5px;
+        padding: 10px 20px;
+        display: inline-block;
+    }
+    .main-banner article a {
+        margin-bottom: 40px;
+        font-size: 10px;
+        font-size: 9px;
+
+    }
+    .chat-sec h2 strong {
+        font-size: 16px;
+        background-color: #ff4328;
+        color: #fff;
+        padding: 5px 20px;
+        display: inline-block;
+        margin-top: 20px;
+    }
+    .chat-sec a.lets {
+        float: inherit;
+        margin-top: 15px;
+    }
+    .chat-sec {
+        padding: 7% 0;
+        background-position: center;
+        background-size: cover;
+    }
+    .packages-sec:before {
+        display: none;
+    }
+    .packages-sec:after {
+        display: none;
+    }
+    .packages-info {
+        margin-top: 25%;
+        height: 500px;
+        background-color: #ffff;
+    }
+    .supreme-sec ul li {
+        border-right: none;
+        padding: 15px 30px;
+    }
+    .footer-bg {
+        text-align: center;
+    }
+    .copy-para p {
+        padding-bottom: 15px;
+    }
+    .slick-slide img {
+        display: block;
+        margin: 0 auto;
+    }
+    .client-sec p {
+        font-weight: 600;
+        text-align: center;
+    }
+    .main-banner article h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+    .testi-slider .slick-prev::before {
+        display: none;
+    }
+    .testi-slider .slick-prev::after {
+        display: none;
+    }
+    .packages-sec .heading h2 {
+        font-size: 28px;
+    }
+    .term-text ul li {
+        border-right: none;
+    }
+    .client_area {
+        margin: 55px 10px 0;
+    }
+
+        .chat-sec ul li a span{
+        display: none;
+    }
+
+    .testimonial {
+    padding: 6% 0 25%;
+    position: relative;
+}
+.supreme-info {
+    margin: 20px auto 0;
+}
+
+.packages-sec {
+    padding: 6% 0 25%;
+}
+
+.chat-sec ul li strong {
+    display: none;
+}
+
+.chat-sec ul li a strong {
+    display: none;
+}
+
+.header-sec .col-12 {
+    -ms-flex: 0 0 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+.entry-box h1 {
+    font-size: 17px;
+}
+
+.entry-right .text h2 {
+    font-size: 20px;
+}
+
+.entry-right p {
+    font-size: 11px;
+    margin: 0;
+}
+
+.entry-right input {
+    height: 40px;
+    padding-left: 10px;
+    font-size: 13px;
+}
+
+.entery-submit {
+    font-size: 12px;
+}
+
+}
+

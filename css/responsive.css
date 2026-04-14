@@ -1,0 +1,224 @@
+@media only screen and (max-width: 1920px) and (min-width: 1445px) {
+  .container {
+    max-width: 1346px;
+  }
+}
+
+@media only screen and (max-width: 1600px) {}
+
+@media only screen and (max-width: 1445px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media only screen and (max-width: 1366px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  html {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  html {
+    font-size: 12px;
+  }
+
+  .stripe_container {
+    padding-top: 5rem;
+  }
+
+  .stripe_container_inner {
+    top: 5rem;
+  }
+
+  .ft-main {
+    padding: 32px 24px 28px 24px;
+  }
+
+  .ft-bottom {
+    padding: 14px 24px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  html {
+    font-size: 11px;
+  }
+
+  .ft-subscribe__form {
+    width: 100%;
+  }
+
+  .ft-top {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .ft-bottom {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 575.98px) {
+
+
+  .hero-content .main-heading {
+    font-size: 3.325rem;
+  }
+
+  .hero-main {
+    top: 34%;
+  }
+
+  .sub-heading {
+    font-size: 2.7rem !important;
+  }
+
+  .client-card_img img {
+    width: 43px;
+  }
+
+  .client-card_content p {
+    font-size: 1rem;
+    max-width: 100%;
+    margin-left: 10px;
+
+  }
+
+  .client-card_img span {
+    font-size: 0.7rem;
+  }
+
+  .ft-badges {
+    display: none;
+  }
+
+  .start-your-website .main-heading {
+    font-size: 5.175rem;
+  }
+
+  .build-website_heading .crown-icon {
+    top: -78px;
+    left: 243px;
+  }
+
+  .build-website_heading .quote-icon {
+    display: none;
+  }
+
+  .logo-section {
+    display: none;
+  }
+
+  .build-website_heading .main-heading {
+    font-size: 4.925rem;
+  }
+
+  .stripe_row.left {
+    position: absolute;
+    bottom: 1.5rem;
+  }
+
+  .stripe_rotate_right {
+    transform: translate(0, -8.5rem) rotate(5.2deg);
+  }
+  .how-works-wrap {
+    width: 100%;
+    padding: 0rem;
+    margin: 0 auto;
+}
+.main-heading{
+  font-size: 4.625rem;
+  margin-top: 20px;
+}
+.cf-wrap{
+  max-width: 100%;
+}
+
+.how-works_card h4{
+  font-size: 3.7rem;
+}
+}
+
+@media (max-width: 320.98px) {
+  .hero-content .main-heading {
+    font-size: 3.325rem;
+  }
+
+  .hero-main {
+    top: 34%;
+  }
+
+  .sub-heading {
+    font-size: 2.7rem !important;
+  }
+
+  .client-card_img img {
+    width: 43px;
+  }
+
+  .client-card_content p {
+    font-size: 1rem;
+    max-width: 100%;
+    margin-left: 10px;
+  }
+
+  .client-card_img span {
+    font-size: 0.7rem;
+  }
+
+  .ft-badges {
+    display: none;
+  }
+
+  .start-your-website .main-heading {
+    font-size: 5.175rem;
+  }
+
+  .build-website_heading .crown-icon {
+    top: -78px;
+    left: 243px;
+  }
+
+  .build-website_heading .quote-icon {
+    display: none;
+  }
+
+  .logo-section {
+    display: none;
+  }
+
+  .build-website_heading .main-heading {
+    font-size: 4.925rem;
+  }
+
+  .stripe_row.left {
+    position: absolute;
+    bottom: 1.5rem;
+  }
+
+  .stripe_rotate_right {
+    transform: translate(0, -8.5rem) rotate(5.2deg);
+  }
+  .how-works-wrap {
+    width: 100%;
+    padding: 0rem;
+    margin: 0 auto;
+}
+
+.cf-wrap{
+  max-width: 100%;
+}
+.how-works_card h4{
+  font-size: 3.7rem;
+}
+}
+
+

@@ -1,0 +1,1 @@
+<script src="<?php echo SITE_URL ?>/js/core/pricingManagement.js"></script>
